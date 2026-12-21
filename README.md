@@ -1,26 +1,31 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hckexx/Hckexx/main/assets/neon-hero.svg" width="100%" alt="Animated cyberpunk skyline with neon water and plants"/>
+<img src="https://raw.githubusercontent.com/Hckexx/Hckexx/main/assets/neon-hero.svg" width="100%" alt="Animated cyberpunk megacity with neon water, rain and glowing skyline"/>
 
-### [ HCKEXX ] // STUDENT • DEVELOPER • AI/ML EXPLORER
+### `H C K E X X`  /  USMAAN
 
-[![GitHub](https://img.shields.io/badge/GITHUB-Hckexx-0B0F1A?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/Hckexx)
-[![Profile Views](https://komarev.com/ghpvc/?username=Hckexx&style=for-the-badge&color=FF3D9A&label=VISITORS)](https://github.com/Hckexx)
+**Computer Science Student · Web Development · AI / ML**
+
+[![GitHub](https://img.shields.io/badge/GITHUB-Hckexx-0B0F1A?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/Hckexx) [![Visitors](https://komarev.com/ghpvc/?username=Hckexx&style=for-the-badge&color=FF3D9A&label=VISITORS)](https://github.com/Hckexx)
+
+<img src="https://raw.githubusercontent.com/Hckexx/Hckexx/main/assets/console.svg" width="100%" alt="Animated developer console"/>
 
 </div>
 
-## 01 // SYSTEM PROFILE
+## `01 / ABOUT`
 
-I'm Usmaan, a computer science student who learns by building. I work across web development, explore AI/ML, and enjoy turning ideas into practical software.
+I'm Usmaan. I like building things, figuring out how they work, and making the next version better. My interests sit around the web, software engineering, and practical AI/ML experiments.
 
-- **FOCUS** Full-stack development and stronger engineering fundamentals
-- **EXPLORING** AI, machine learning, and useful applications
-- **BUILD MODE** Interfaces, tools, experiments, and product ideas
-- **CURRENT OBJECTIVE** Write cleaner code. Design better experiences. Ship things that work.
+```yaml
+currently: learning and building
+focus: full-stack web development
+exploring: AI / ML
+workflow: design -> build -> test -> improve
+```
 
-<img src="https://raw.githubusercontent.com/Hckexx/Hckexx/main/assets/neon-divider.svg" width="100%" alt="Animated neon water and moving plants"/>
+<img src="https://raw.githubusercontent.com/Hckexx/Hckexx/main/assets/neon-divider.svg" width="100%" alt="Animated neon waterline and plants"/>
 
-## 02 // TECH STACK
+## `02 / TOOLKIT`
 
 <div align="center">
 
@@ -36,20 +41,26 @@ I'm Usmaan, a computer science student who learns by building. I work across web
 
 </div>
 
-## 03 // SELECTED BUILDS
+## `03 / SELECTED PROJECTS`
 
-| Repository | Brief |
-|:--|:--|
-| [LauraTV](https://github.com/Hckexx/LauraTV) | Media streaming application and player-focused experimentation. |
-| [Laura](https://github.com/Hckexx/Laura) | Laura project and application work. |
-| [Laura_web](https://github.com/Hckexx/Laura_web) | Web companion for the Laura project. |
-| [LauraAdmin](https://github.com/Hckexx/LauraAdmin) | Administration interface for the Laura ecosystem. |
-| [AgriNex](https://github.com/Hckexx/agrinex) | Frontend college demo exploring AI-assisted agriculture workflows. |
-| [ClauseLens](https://github.com/Hckexx/ClauseLens) | An exploration of clearer clause and document workflows. |
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/Hckexx/LauraTV"><b>LauraTV ↗</b></a><br/>Media streaming application and player-focused experimentation.</td>
+<td width="50%"><a href="https://github.com/Hckexx/Laura"><b>Laura ↗</b></a><br/>Laura application and project development.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Hckexx/Laura_web"><b>Laura_web ↗</b></a><br/>Web companion for the Laura project.</td>
+<td><a href="https://github.com/Hckexx/LauraAdmin"><b>LauraAdmin ↗</b></a><br/>Administration interface for the Laura ecosystem.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Hckexx/agrinex"><b>AgriNex ↗</b></a><br/>Frontend college demo exploring AI-assisted agriculture workflows.</td>
+<td><a href="https://github.com/Hckexx/ClauseLens"><b>ClauseLens ↗</b></a><br/>An exploration of clearer clause and document workflows.</td>
+</tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/Hckexx/Hckexx/main/assets/neon-divider.svg" width="100%" alt="Animated neon divider"/>
 
-## 04 // TELEMETRY
+## `04 / GITHUB TELEMETRY`
 
 <div align="center">
 
@@ -62,22 +73,20 @@ I'm Usmaan, a computer science student who learns by building. I work across web
 
 </div>
 
-## 05 // CONTRIBUTION SIGNAL
+## `05 / CONTRIBUTION MATRIX`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hckexx/Hckexx/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+![Contribution snake](https://raw.githubusercontent.com/Hckexx/Hckexx/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Hckexx/Hckexx/main/assets/neon-divider.svg" width="100%" alt="Animated neon waterline"/>
 
 <div align="center">
 
-**SYSTEM STATUS: LEARNING // BUILDING // REPEATING**
+**STAY CURIOUS. BUILD WITH INTENT. SHIP THE NEXT ITERATION.**
 
-<img src="https://raw.githubusercontent.com/Hckexx/Hckexx/main/assets/neon-divider.svg" width="100%" alt="Animated neon waterline"/>
-
-<sub>NO FINAL FORM. JUST BETTER BUILDS.</sub>
+<sub>HCKEXX // END OF TRANSMISSION</sub>
 
 </div>
