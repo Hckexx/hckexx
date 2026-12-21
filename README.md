@@ -26,6 +26,7 @@
 <a href="https://github.com/Hckexx/LauraAdmin"><img width="49%" src="./assets/projects/laura-admin.svg" alt="Laura Admin project card"/></a>
 <a href="https://github.com/Hckexx/agrinex"><img width="49%" src="./assets/projects/agrinex.svg" alt="AgriNex project card"/></a>
 <a href="https://github.com/Hckexx/ClauseLens"><img width="49%" src="./assets/projects/clauselens.svg" alt="ClauseLens project card"/></a>
+<a href="https://github.com/Hckexx/media"><img width="49%" src="./assets/projects/my-video-saver.svg" alt="My Video Saver project card"/></a>
 
 </div>
 
